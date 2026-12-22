@@ -357,3 +357,50 @@ a:hover{color:var(--cocoa)}
   .legal-hero{padding-top:22px}
 }
 @media (max-width:600px){.stage-caption .cap-dev{display:block}}
+
+/* Two products: Bloompip Play + Bloompip Guides (Dec 22, 2026 architecture) */
+.hero-products{position:relative;z-index:3;display:flex;flex-wrap:wrap;gap:6px 10px;margin:14px 0 18px;font-weight:800;color:var(--sage-d)}
+.hero-products a{color:var(--sage-d);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.products{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.product{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:34px 32px 30px;box-shadow:var(--shadow-sm);overflow:hidden;display:flex;flex-direction:column}
+.product::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:var(--sage)}
+.product-guides::before{background:var(--terra)}
+.product-tag{align-self:flex-start;display:inline-block;background:var(--sage-soft);color:var(--sage-d);font-weight:800;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:3px 12px;margin-bottom:14px}
+.product-guides .product-tag{background:var(--terra-soft);color:var(--terra-d)}
+.product h3{display:flex;align-items:center;gap:14px;font-size:1.75rem;margin-bottom:6px}
+.product h3 .ico{flex:none;width:50px;height:50px;border-radius:16px;display:grid;place-items:center;background:var(--sage-soft);color:var(--sage-d)}
+.product-guides h3 .ico{background:var(--terra-soft);color:var(--terra-d)}
+.product h3 .ico svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.product-sub{font-weight:800;color:var(--cocoa-2);margin:0 0 14px}
+.product-list{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:10px}
+.product-list li{position:relative;padding-left:26px;color:var(--cocoa-2)}
+.product-list li::before{content:"";position:absolute;left:2px;top:.55em;width:11px;height:11px;border-radius:50% 50% 50% 0;background:var(--sage);transform:rotate(-45deg)}
+.product-guides .product-list li::before{background:var(--terra)}
+.product-status{margin:auto 0 0;padding-top:14px;border-top:1px dashed var(--line);color:var(--cocoa-2);font-size:.97rem}
+@media (max-width:980px){.products{grid-template-columns:1fr}}
+@media (max-width:760px){.product{padding:28px 22px 24px}.product h3{font-size:1.5rem}}
+
+/* Keep anchor targets clear of the sticky header */
+section[id],:target{scroll-margin-top:96px}
+
+/* GB-67 v2: review fixes */
+html{scroll-padding-top:104px}
+section,.page-hero,.legal-hero,.hero{scroll-margin-top:104px}
+.hero-products{gap:6px 18px;margin:16px 0 0}
+.products-note{margin:18px 0 0;color:var(--muted);font-size:.95rem;font-weight:700}
+.product{padding:30px 28px 26px}
+.product-list{gap:8px;margin-bottom:16px}
+.product h3{font-size:1.65rem}
+@media (max-width:980px){
+  .hero-grid{display:flex;flex-direction:column}
+  .hero-art{display:contents}
+  .hero-intro{order:1}
+  .hero-art .stage-frame{order:2;margin-top:18px}
+  .hero-art .stage-caption{order:3}
+  .hero-copy{order:4;margin-top:18px}
+  .hero-art .pip-strip{order:5;margin-top:18px}
+}
+@media (max-width:760px){
+  .hero .status-pill{white-space:normal;font-size:.86rem}
+  .product{padding:24px 20px 22px}
+}
