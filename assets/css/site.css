@@ -936,3 +936,10 @@ section,.page-hero,.legal-hero,.hero{scroll-margin-top:104px}
   .world-hero .world-intro{margin-top:12px;padding-top:10px}
   .world-jump{margin-top:6px;font-size:.95rem}
 }
+
+/* Mochi's Nook Story Kitchen hero atmosphere */
+.world-mochi {
+  background-image: linear-gradient(180deg, rgba(255, 248, 238, 0.88) 0%, rgba(255, 244, 229, 0.84) 55%, rgba(255, 248, 238, 0.92) 100%), url('/assets/img/mochis-nook.webp');
+  background-size: cover;
+  background-position: center;
+}
