@@ -1,6 +1,22 @@
 {
   "schema": "bloompip-site.asset-manifest.v1",
   "zeroRepeatPolicy": true,
+  "homepageWorldCards": [
+    "BP-002",
+    "BP-003",
+    "BP-004",
+    "BP-005",
+    "BP-006",
+    "BP-007"
+  ],
+  "worldsPageUniqueSlots": [
+    "BP-028",
+    "BP-029",
+    "BP-030",
+    "BP-031",
+    "BP-032",
+    "BP-033"
+  ],
   "awaitingUniqueReplacement": [
     {
       "slot": "BP-008",
@@ -11,8 +27,8 @@
       "note": "Missing Fennel card"
     },
     {
-      "slot": "BP-002..007",
-      "note": "/worlds/ cards"
+      "slot": "BP-028..033",
+      "note": "Dedicated /worlds/ unique slots (keeping BP-002..007 strictly on Homepage)"
     },
     {
       "slot": "BP-010",
