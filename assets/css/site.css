@@ -936,3 +936,22 @@ section,.page-hero,.legal-hero,.hero{scroll-margin-top:104px}
   .world-hero .world-intro{margin-top:12px;padding-top:10px}
   .world-jump{margin-top:6px;font-size:.95rem}
 }
+
+/* Standalone B2B Educators, Libraries & Therapy Clinics page */
+.educators-wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.educators-header { background: #FAF5EC; border-bottom: 1px solid #E5D8C3; padding: 14px 0; }
+.educators-header .educators-wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.educators-brand { font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 1.35rem; color: #3B3340; text-decoration: none; }
+.educators-header nav { display: flex; gap: 18px; flex-wrap: wrap; }
+.educators-header nav a { font-family: 'Andika', sans-serif; color: #3B3340; text-decoration: none; font-weight: 600; }
+.educators-main { background: #FAF5EC; color: #3B3340; font-family: 'Andika', sans-serif; line-height: 1.6; }
+.educators-hero { padding: 48px 0 32px; }
+.educators-eyebrow { font-weight: 700; color: #7B4A2E; margin: 0 0 10px; }
+.educators-hero h1 { font-family: 'Fredoka', sans-serif; font-size: clamp(1.9rem, 3.6vw, 2.75rem); line-height: 1.15; margin: 0 0 14px; color: #2D2533; }
+.educators-lead { font-size: 1.125rem; max-width: 720px; margin: 0 0 22px; }
+.educators-cta { display: inline-block; background: #2E6E9E; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-weight: 600; padding: 14px 24px; border-radius: 999px; text-decoration: none; }
+.educators-section { padding: 28px 0 44px; }
+.educators-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.educators-card { background: #FFFDF8; border: 2px solid #E5D8C3; border-radius: 18px; padding: 22px; }
+.educators-card h2 { font-family: 'Fredoka', sans-serif; font-size: 1.25rem; margin: 0 0 8px; color: #2D2533; }
+.educators-pilot { border-top: 1px solid #E5D8C3; padding-bottom: 64px; }
