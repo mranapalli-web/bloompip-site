@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Early Access · Bloompip</title>
-<meta name="description" content="Request Bloompip early access by emailing satish@bloompip.com. For parents and educators. No child information needed.">
+<meta name="description" content="Join the Bloompip early-access waitlist with your email, or email satish@bloompip.com. For parents and educators. No child information needed.">
 <link rel="canonical" href="https://bloompip.com/join-beta/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bloompip">
 <meta property="og:title" content="Early Access · Bloompip">
-<meta property="og:description" content="Request Bloompip early access by emailing satish@bloompip.com. For parents and educators. No child information needed.">
+<meta property="og:description" content="Join the Bloompip early-access waitlist with your email, or email satish@bloompip.com. For parents and educators. No child information needed.">
 <meta property="og:url" content="https://bloompip.com/join-beta/">
 <meta property="og:image" content="https://bloompip.com/assets/img/tidal-theater.jpg">
 <meta name="theme-color" content="#FAF5EC">
@@ -48,22 +48,47 @@
   </div>
 </section>
 <section class="section" style="padding-top:20px">
-  <div class="wrap split" style="align-items:start">
-    <div class="email-card">
-      <h2 style="font-size:1.6rem">Join the early-access interest list by email</h2>
-      <p>Send a short email to:</p>
-      <p><a class="addr" href="mailto:satish@bloompip.com?subject=Bloompip%20early%20access">satish@bloompip.com</a></p>
-      <div class="btn-row"><a class="btn btn-primary" href="mailto:satish@bloompip.com?subject=Bloompip%20early%20access">Open email to Satish</a></div>
-      <div class="template">
-        <p style="margin-bottom:8px"><strong>Helpful to include (all optional):</strong></p>
-        <dl>
-          <dt>Subject</dt><dd>Bloompip early access</dd>
-          <dt>You are</dt><dd>A parent/guardian or an educator</dd>
-          <dt>Device</dt><dd>Android, iOS, or both</dd>
-          <dt>Child’s grade</dt><dd>Pre-K, Kindergarten, 1st, or 2nd Grade (no names, please)</dd>
-        </dl>
+  <div class="wrap split waitlist-layout" style="align-items:start">
+    <div class="email-card waitlist-card" id="waitlist">
+      <h2 style="font-size:1.6rem">Join the early-access waitlist</h2>
+      <div class="waitlist-options">
+        <div class="waitlist-option waitlist-primary">
+          <h3 class="waitlist-heading">Enter your email</h3>
+          <p class="waitlist-sub">Parents, guardians, and educators: add your email and we’ll share early-access news.</p>
+          <form class="waitlist-form" id="waitlist-form" action="https://formsubmit.co/ajax/satish@bloompip.com" method="POST" novalidate>
+            <label class="waitlist-label" for="waitlist-email">Parent or educator email</label>
+            <div class="waitlist-row">
+              <input class="waitlist-input" id="waitlist-email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254" placeholder="Enter your email for the waitlist" aria-describedby="waitlist-status waitlist-note">
+              <button class="btn btn-primary waitlist-submit" type="submit">Join Waitlist</button>
+            </div>
+            <input type="hidden" name="_subject" value="Bloompip early-access waitlist signup">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <div class="waitlist-honey" aria-hidden="true"><label for="waitlist-company">Leave this field empty</label><input id="waitlist-company" name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+            <p class="waitlist-status" id="waitlist-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          </form>
+          <p class="muted waitlist-note" id="waitlist-note">Adults only. Please don’t enter your child’s name or other details about your child.</p>
+        </div>
+        <div class="waitlist-divider" aria-hidden="true"><span>or</span></div>
+        <div class="waitlist-option waitlist-secondary">
+          <h3 class="waitlist-heading">Or email us directly</h3>
+          <p class="waitlist-sub">Prefer to write to us? Send a short email to:</p>
+          <p><a class="addr" href="mailto:satish@bloompip.com?subject=Bloompip%20early%20access">satish@bloompip.com</a></p>
+          <div class="btn-row"><a class="btn btn-secondary" href="mailto:satish@bloompip.com?subject=Bloompip%20early%20access">Open email to Satish</a></div>
+          <div class="template">
+            <p style="margin-bottom:8px"><strong>Helpful to include (all optional):</strong></p>
+            <dl>
+              <dt>Subject</dt><dd>Bloompip early access</dd>
+              <dt>You are</dt><dd>A parent/guardian or an educator</dd>
+              <dt>Device</dt><dd>Android, iOS, or both</dd>
+              <dt>Child’s grade</dt><dd>Pre-K, Kindergarten, 1st, or 2nd Grade (no names, please)</dd>
+            </dl>
+          </div>
+        </div>
       </div>
-      <p class="muted" style="margin:16px 0 0">Please don’t include your child’s name or other personal details about your child. We only use your email to reply about early access.</p>
+      <p class="muted" style="margin:18px 0 0">We only use your email to reply about early access. No spam.</p>
+      <p class="join-means"><strong>What joining means:</strong> occasional development updates and potential invitations to family playtesting. There is no guaranteed release date.</p>
+      <p class="waitlist-privacy-split"><strong>Two different things:</strong> this website waitlist collects only an adult’s email address so we can share early-access news. Bloompip Play, the kids’ app, is built for <strong>100% offline kids’ gameplay</strong> and does not collect children’s information. See our <a href="/privacy/">Privacy Policy</a>.</p>
     </div>
     <div>
       <h2 style="font-size:1.6rem">What early access means</h2>
@@ -81,7 +106,7 @@
         <li>Bloompip Play v1 does not access the microphone or camera.</li>
         <li>Calm Mode and sensory controls for every kind of learner.</li>
       </ul>
-      <p>Bloompip is operated by <strong>AIROCKS LLC</strong>. See our <a href="/privacy/">Privacy Policy</a> and <a href="/terms/">Terms of Service</a>.</p>
+      <p>Bloompip is built by <strong>AIROCKS LLC</strong>. See our <a href="/privacy/">Privacy Policy</a> and <a href="/terms/">Terms of Service</a>.</p>
     </div>
   </div>
 </section>
@@ -93,8 +118,8 @@
       <div>
         <div class="foot-brand">Bloompip</div>
         <p class="foot-tag">A little world. A big imagination.</p>
-        <p>Bloompip Play is a handmade learning universe with 100% offline gameplay for children, including autistic, non-speaking, and neurodivergent learners, planned for an initial US launch for ages 4–7. Bloompip Guides is planned as a separate adult-only coaching portal for parents and teachers. Every child blooms in their own time.</p>
-        <p>Bloompip is operated by <strong>AIROCKS LLC</strong>.</p>
+        <p>A handmade learning universe with 100% offline gameplay for children, including autistic, non-speaking, and neurodivergent learners. Every child blooms in their own time.</p>
+        <p>Bloompip is built by <strong>AIROCKS LLC</strong>.</p>
       </div>
       <div>
         <h2>Explore</h2>
