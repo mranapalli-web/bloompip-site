@@ -11,7 +11,6 @@
 <meta property="og:title" content="Early Access · Bloompip">
 <meta property="og:description" content="Join the Bloompip early-access waitlist with your email, or email satish@bloompip.com. For parents and educators. No child information needed.">
 <meta property="og:url" content="https://bloompip.com/join-beta/">
-<meta property="og:image" content="https://bloompip.com/assets/img/tidal-theater.jpg">
 <meta name="theme-color" content="#FAF5EC">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/fredoka.woff" as="font" type="font/woff" crossorigin>
@@ -56,6 +55,7 @@
           <h3 class="waitlist-heading">Enter your email</h3>
           <p class="waitlist-sub">Parents, guardians, and educators: add your email and we’ll share early-access news.</p>
           <form class="waitlist-form" id="waitlist-form" action="https://formsubmit.co/ajax/satish@bloompip.com" method="POST" novalidate>
+            <label class="waitlist-consent"><input type="checkbox" id="adult-consent" name="adult_consent" value="yes" required aria-describedby="waitlist-status"> <span>I am an adult (18+) consenting to receive Bloompip early-access updates. See our <a href="/privacy/">Privacy Notice</a>. Unsubscribe anytime with one click.</span></label>
             <label class="waitlist-label" for="waitlist-email">Parent or educator email</label>
             <div class="waitlist-row">
               <input class="waitlist-input" id="waitlist-email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254" placeholder="Enter your email for the waitlist" aria-describedby="waitlist-status waitlist-note">
@@ -66,8 +66,6 @@
             <input type="hidden" name="_captcha" value="false">
             <div class="waitlist-honey" aria-hidden="true"><label for="waitlist-company">Leave this field empty</label><input id="waitlist-company" name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
             <p class="waitlist-status" id="waitlist-status" role="status" aria-live="polite" aria-atomic="true"></p>
-            <label style="display:block;margin:10px 0;"><input type="checkbox" id="adult-consent" name="adult_consent" required> I am an adult (18+) consenting to receive Bloompip early-access updates. See our <a href="/privacy/">Privacy Notice</a>. Unsubscribe anytime with one click.</label>
-  
 </form>
           <p class="muted waitlist-note" id="waitlist-note">Adults only. Please don’t enter your child’s name or other details about your child.</p>
         </div>
@@ -138,6 +136,8 @@
         <ul class="foot-links">
           <li><a href="/privacy/">Privacy Policy</a></li>
           <li><a href="/terms/">Terms of Service</a></li>
+          <li><a href="/grown-ups/">Grown-Ups</a></li>
+          <li><a href="/press/">Press</a></li>
           <li><a href="mailto:satish@bloompip.com">satish@bloompip.com</a></li>
         </ul>
       </div>

@@ -45,4 +45,5 @@ const crossPageReuses = [...imgToPages.entries()].filter(([, pages]) => pages.si
 console.log('Bloompip Site Unique Asset Audit — Duplicate hashes:', dupHashes.length, '| Cross-page reuses:', crossPageReuses.length);
 for (const [h, files] of dupHashes) console.log('  [DUP HASH]', h, files.join(', '));
 for (const [asset, pages] of crossPageReuses) console.log('  [CROSS-PAGE]', asset, '->', [...pages].join(', '));
-process.exit(dupHashes.length === 0 ? 0 : 1);
+const nonLogoCrossPage = crossPageReuses.filter(([asset]) => !/pip-sproutling\.(?:webp|jpe?g)$/i.test(asset));
+process.exit(dupHashes.length === 0 && nonLogoCrossPage.length === 0 ? 0 : 1);
