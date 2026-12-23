@@ -1,6 +1,6 @@
 // Bloompip site interactions: mobile menu + 6-Worlds Explorer tabs.
-// Locked subject labels: Tidal Theater = Math, Mochi's Nook = Reading, Biscuit's Meadow = Let's Talk,
-// Mossle's Valley = Science, Fennel's Hollow = Puzzles, Lumi's Grove = Art & Music.
+// Locked subject labels: Tidal Theater = Numbers & Shapes, Mochi's Nook = Books & Baking, Muffin's Meadow = Emotions & Choices,
+// Mossle's Valley = Nature & Science, Fennel's Hollow = Gears & Puzzles, Lumi's Grove = Art & Music.
 (function () {
   "use strict";
 
@@ -161,6 +161,8 @@
       chips.appendChild(li);
     });
     count.textContent = "World " + (tabs.indexOf(tab) + 1) + " of " + tabs.length;
+    var wlink = panel.querySelector("[data-world-link]");
+    if (wlink && d.page) { wlink.href = d.page; wlink.textContent = "Step inside " + d.title; }
     panel.setAttribute("aria-labelledby", tab.id);
     if (setFocus) tab.focus();
   }
@@ -188,8 +190,8 @@
     "Letter sounds": "Mochi opens a tiny book and hums ‘mmm’. Which picture starts with that sound: moon, sun, or leaf?",
     "Sight words": "Spot the word ‘the’ hiding on the bookmarks around Mochi’s cozy nook.",
     "Story comprehension": "After the story, Mochi asks: who helped the little bird find its nest?",
-    "Picture-card choices": "Biscuit holds up picture cards for apple, ball, and bubbles. Tap the one you want!",
-    "Feelings & needs": "Biscuit’s tummy rumbles. Tap the picture card that shows ‘hungry’ or ‘thirsty’.",
+    "Picture-card choices": "Muffin holds up picture cards for apple, ball, and bubbles. Tap the one you want!",
+    "Feelings & needs": "Muffin’s tummy rumbles. Tap the picture card that shows ‘hungry’ or ‘thirsty’.",
     "Picture choices, no speech needed": "Tap a picture to say hello, ask for a break, or pick a game. No speaking needed.",
     "Observing & sorting": "Mossle gathers leaves, stones, and seed pods. Drag each one into the matching basket.",
     "Plants & animals": "A tiny sprout pops up in Mossle’s greenhouse. What does it need to grow: sun, water, or both?",
