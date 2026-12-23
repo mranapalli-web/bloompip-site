@@ -420,11 +420,11 @@ section,.page-hero,.legal-hero,.hero{scroll-margin-top:104px}
   .world-info>div{grid-column:2;grid-row:4;justify-self:start;align-self:start;margin-top:14px}
 }
 
-/* Meet Pip portrait (worlds page): matte inset so both hands have clear breathing room inside the white frame */
+/* Sunpip portrait (worlds page): matte inset so both hands have clear breathing room inside the white frame */
 .pip-portrait{padding:12px 14px 14px;background:#fff}
 .pip-portrait img{border-radius:16px}
 
-/* Home "Meet Pip, the Sproutling" strip: show Pip's full body instead of a square cover crop */
+/* Home "Sunpip" strip: show Pip's full body instead of a square cover crop */
 .pip-strip picture{flex:none;display:block}
 .pip-strip img{width:60px;height:auto;aspect-ratio:436/614;object-fit:contain;object-position:center;border-radius:12px}
 @media (max-width:760px){.pip-strip img{width:54px;height:auto}}
@@ -936,3 +936,65 @@ section,.page-hero,.legal-hero,.hero{scroll-margin-top:104px}
   .world-hero .world-intro{margin-top:12px;padding-top:10px}
   .world-jump{margin-top:6px;font-size:.95rem}
 }
+
+/* Beat-95 Phase A styles */
+.b95-body { background: #FAF5EC; color: #3B3340; font-family: 'Andika', sans-serif; margin: 0; line-height: 1.6; }
+.b95-wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.b95-header { border-bottom: 1px solid #E5D8C3; padding: 14px 0; }
+.b95-header .b95-wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.b95-brand { font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 1.35rem; color: #3B3340; text-decoration: none; }
+.b95-header nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.b95-header nav a { color: #3B3340; text-decoration: none; font-weight: 600; }
+.b95-main { padding: 40px 20px 64px; }
+.b95-card { background: #FFFDF8; border: 2px solid #E5D8C3; border-radius: 16px; padding: 20px; margin: 18px 0; }
+@media (prefers-reduced-motion: reduce) { .b95-card, .b95-body * { transition: none !important; animation: none !important; } }
+
+.b95-aac-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+.b95-aac-btn { background: #FFFDF8; border: 2px solid #D9CBB8; border-radius: 999px; padding: 10px 18px; font-family: 'Fredoka', sans-serif; font-weight: 600; color: #3B3340; cursor: pointer; }
+.b95-pill { display: inline-block; background: #F0F6F2; border-radius: 999px; padding: 6px 14px; font-size: 0.9rem; }
+#b95-faq details { background: #FFFDF8; border: 2px solid #E5D8C3; border-radius: 14px; padding: 12px 16px; margin-bottom: 10px; }
+#b95-faq summary { font-family: 'Fredoka', sans-serif; font-weight: 600; cursor: pointer; }
+
+/* Beat-95 Phase A sections (progression, Calm/AAC preview, trust, FAQ) */
+.b95-section .section-head{margin-bottom:22px}
+.b95-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.b95-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.b95-card{background:#FFFDF8;border:2px solid #E5D8C3;border-radius:20px;padding:22px 24px;box-shadow:0 6px 18px rgba(92,70,48,.07)}
+.b95-card h2,.b95-card h3{margin-top:0}
+.b95-card p:last-child{margin-bottom:0}
+.b95-calm-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch}
+.b95-calm-controls{background:#FFFDF8;border:2px solid #E5D8C3;border-radius:22px;padding:22px 24px}
+.b95-toggle{min-height:48px;border-radius:999px}
+.b95-toggle[aria-pressed="true"]{background:#E7F0E6;border-color:#9DBB9A;color:#2F4A33}
+.b95-aac-row{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 12px}
+.b95-aac-btn{min-width:84px;min-height:52px;background:#FFFDF8;border:2px solid #D9CBB8;border-radius:999px;padding:10px 22px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.05rem;color:#3B3340;cursor:pointer;box-shadow:0 3px 0 #E2D3BC;transition:background .2s,border-color .2s,transform .15s}
+.b95-aac-btn:hover{background:#FBF3E4}
+.b95-aac-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #E2D3BC}
+.b95-aac-btn:focus-visible,.b95-toggle:focus-visible{outline:3px solid #C98A5B;outline-offset:3px}
+.b95-aac-btn[aria-pressed="true"]{background:#F3E3C8;border-color:#C9A26B;color:#5A3E22}
+.b95-pill{display:inline-block;background:#F0F6F2;border:1px solid #D5E4D8;border-radius:999px;padding:6px 16px;font-size:.95rem;font-weight:600;color:#34503A;margin:6px 0 0}
+.b95-calm-card{border-radius:22px;padding:26px;border:2px solid #E8C9A8;background:linear-gradient(160deg,#FFE7C2,#FFD3A8 55%,#F7C6B0);display:flex;flex-direction:column;justify-content:center;transition:background .4s,border-color .4s}
+.b95-calm-card-mode{font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.4rem;margin:0 0 6px;color:#5A3A22}
+.b95-calm-card-line{margin:0;color:#5A4334}
+.b95-calm-dots{display:flex;gap:10px;margin-top:18px}
+.b95-calm-dots span{width:18px;height:18px;border-radius:50%;background:#E38B5A;animation:b95-bob 1.4s ease-in-out infinite}
+.b95-calm-dots span:nth-child(2){animation-delay:.2s;background:#D9A441}
+.b95-calm-dots span:nth-child(3){animation-delay:.4s;background:#C96F6F}
+@keyframes b95-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.b95-calm-card[data-mode="calm"]{background:linear-gradient(160deg,#F4F1E6,#E6EEE4 60%,#DDE7E3);border-color:#BFD0C2}
+.b95-calm-card[data-mode="calm"] .b95-calm-card-mode{color:#34503A}
+.b95-calm-card[data-mode="calm"] .b95-calm-dots span{animation:none;background:#A9BFAE}
+.b95-faq-wrap{max-width:860px}
+#b95-faq details{background:#FFFDF8;border:2px solid #E5D8C3;border-radius:16px;padding:14px 18px;margin-bottom:10px}
+#b95-faq summary{font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.08rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+#b95-faq summary::-webkit-details-marker{display:none}
+#b95-faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:3px solid #B5774C;border-bottom:3px solid #B5774C;transform:rotate(45deg);transition:transform .2s;margin-top:-4px}
+#b95-faq details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+#b95-faq details p{margin:10px 0 2px;color:#5A4A40}
+.waitlist-consent{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;font-size:.95rem;line-height:1.45}
+.waitlist-consent input{flex:none;width:22px;height:22px;margin-top:1px;accent-color:#B5774C}
+.waitlist-consent input[aria-invalid="true"]{outline:3px solid #B4533C;outline-offset:2px}
+@media (max-width:900px){.b95-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.b95-calm-layout,.b95-two{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.b95-grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.b95-calm-dots span,.b95-aac-btn,#b95-faq summary::after,.b95-calm-card{animation:none!important;transition:none!important}}
+.wk-flag-art img[src*="flagship-octopip-impossible-bakery"]{aspect-ratio:16/9}

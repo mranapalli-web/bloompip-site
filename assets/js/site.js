@@ -71,6 +71,14 @@
         return;
       }
       wInput.removeAttribute("aria-invalid");
+      var consent = document.getElementById("adult-consent");
+      if (consent && !consent.checked) {
+        consent.setAttribute("aria-invalid", "true");
+        setStatus("Please confirm you are an adult (18+) before joining the waitlist.", "error", false);
+        consent.focus();
+        return;
+      }
+      if (consent) consent.removeAttribute("aria-invalid");
       var honey = wf.querySelector('[name="_honey"]');
       if (honey && honey.value) { // bot: pretend success, send nothing
         setStatus("Thanks! You’re on the Bloompip waitlist.", "ok", false);
@@ -107,6 +115,10 @@
         if (timer) clearTimeout(timer);
         wBtn.disabled = false;
       });
+    });
+    var consentBox = document.getElementById("adult-consent");
+    if (consentBox) consentBox.addEventListener("change", function () {
+      if (consentBox.checked) { consentBox.removeAttribute("aria-invalid"); setStatus("", "", false); }
     });
     wInput.addEventListener("input", function () {
       if (wInput.getAttribute("aria-invalid") === "true" && EMAIL_RE.test((wInput.value || "").trim())) {
@@ -268,4 +280,31 @@
       close(homeChips);
     }).observe(homeChips, { childList: true });
   }
+
+  // Homepage Calm Mode preview + AAC buttons
+  var calmBtn = document.getElementById("b95-calm-toggle");
+  if (calmBtn) {
+    var calmCard = document.getElementById("b95-calm-card");
+    var calmStatus = document.getElementById("b95-calm-status");
+    calmBtn.addEventListener("click", function () {
+      var calm = calmBtn.getAttribute("aria-pressed") !== "true";
+      calmBtn.setAttribute("aria-pressed", String(calm));
+      calmBtn.textContent = calm ? "Switch to Standard Play" : "Switch to Calm Mode";
+      if (calmCard) calmCard.setAttribute("data-mode", calm ? "calm" : "standard");
+      var mode = document.getElementById("b95-calm-card-mode");
+      var line = document.getElementById("b95-calm-card-line");
+      if (mode) mode.textContent = calm ? "Calm Mode — Take your time." : "Standard Play";
+      if (line) line.textContent = calm ? "Softer colors, still motion, and quiet, gentle sounds." : "Bright colors, gentle motion, and cheerful clay sounds.";
+      if (calmStatus) calmStatus.textContent = calm ? "Calm Mode — Take your time." : "Standard Play";
+    });
+  }
+  var aacBtns = document.querySelectorAll(".b95-aac-btn[data-aac]");
+  var aacOut = document.getElementById("b95-aac-feedback");
+  var aacLines = { Stop: "Stop — everything pauses gently.", Break: "Break — time for a little rest.", Calm: "Calm — slow breaths, soft and quiet.", Help: "Help — a grown-up can help." };
+  Array.prototype.forEach.call(aacBtns, function (b) {
+    b.addEventListener("click", function () {
+      Array.prototype.forEach.call(aacBtns, function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+      if (aacOut) aacOut.textContent = aacLines[b.getAttribute("data-aac")] || ("Selected: " + b.getAttribute("data-aac"));
+    });
+  });
 })();

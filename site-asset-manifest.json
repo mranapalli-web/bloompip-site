@@ -1,0 +1,124 @@
+{
+  "schema": "bloompip-site.asset-manifest.v1",
+  "zeroRepeatPolicy": true,
+  "homepageWorldCards": [
+    "BP-002",
+    "BP-003",
+    "BP-004",
+    "BP-005",
+    "BP-006",
+    "BP-007"
+  ],
+  "worldsPageUniqueSlots": [
+    "BP-028",
+    "BP-029",
+    "BP-030",
+    "BP-031",
+    "BP-032",
+    "BP-033"
+  ],
+  "awaitingUniqueReplacement": [],
+  "wiredApproved": [
+    {
+      "slot": "BP-008",
+      "status": "wired",
+      "approved": true,
+      "page": "index.html",
+      "files": [
+        "assets/images/flagship-octopip-impossible-bakery.jpg",
+        "assets/images/flagship-octopip-impossible-bakery.webp",
+        "assets/images/flagship-octopip-impossible-bakery-800.webp"
+      ],
+      "source": "V2-locked Octopip reference scene"
+    },
+    {
+      "slot": "BP-009",
+      "status": "wired",
+      "approved": true,
+      "page": "index.html",
+      "files": [
+        "assets/images/flagship-fennel-curious-contraption.jpg",
+        "assets/images/flagship-fennel-curious-contraption.webp",
+        "assets/images/flagship-fennel-curious-contraption-800.webp"
+      ]
+    },
+    {
+      "slot": "BP-010",
+      "status": "wired",
+      "approved": true,
+      "page": "worlds/index.html",
+      "files": [
+        "assets/img/egg-hatch.jpg",
+        "assets/img/egg-hatch.webp",
+        "assets/img/egg-hatch-760.webp"
+      ],
+      "source": "V2-locked Sunpip reference scene"
+    },
+    {
+      "slot": "BP-028",
+      "status": "wired",
+      "approved": true,
+      "page": "worlds/index.html",
+      "files": [
+        "assets/img/worlds-page/bp-028-tidal-theater.jpg",
+        "assets/img/worlds-page/bp-028-tidal-theater.webp",
+        "assets/img/worlds-page/bp-028-tidal-theater-760.webp"
+      ]
+    },
+    {
+      "slot": "BP-029",
+      "status": "wired",
+      "approved": true,
+      "page": "worlds/index.html",
+      "files": [
+        "assets/img/worlds-page/bp-029-mochis-nook.jpg",
+        "assets/img/worlds-page/bp-029-mochis-nook.webp",
+        "assets/img/worlds-page/bp-029-mochis-nook-760.webp"
+      ]
+    },
+    {
+      "slot": "BP-030",
+      "status": "wired",
+      "approved": true,
+      "page": "worlds/index.html",
+      "files": [
+        "assets/img/worlds-page/bp-030-muffins-meadow.jpg",
+        "assets/img/worlds-page/bp-030-muffins-meadow.webp",
+        "assets/img/worlds-page/bp-030-muffins-meadow-760.webp"
+      ]
+    },
+    {
+      "slot": "BP-031",
+      "status": "wired",
+      "approved": true,
+      "page": "worlds/index.html",
+      "files": [
+        "assets/img/worlds-page/bp-031-mossles-valley.jpg",
+        "assets/img/worlds-page/bp-031-mossles-valley.webp",
+        "assets/img/worlds-page/bp-031-mossles-valley-760.webp"
+      ]
+    },
+    {
+      "slot": "BP-032",
+      "status": "wired",
+      "approved": true,
+      "page": "worlds/index.html",
+      "files": [
+        "assets/img/worlds-page/bp-032-fennels-hollow.jpg",
+        "assets/img/worlds-page/bp-032-fennels-hollow.webp",
+        "assets/img/worlds-page/bp-032-fennels-hollow-760.webp"
+      ]
+    },
+    {
+      "slot": "BP-033",
+      "status": "wired",
+      "approved": true,
+      "page": "worlds/index.html",
+      "files": [
+        "assets/img/worlds-page/bp-033-lumis-grove.jpg",
+        "assets/img/worlds-page/bp-033-lumis-grove.webp",
+        "assets/img/worlds-page/bp-033-lumis-grove-760.webp"
+      ]
+    }
+  ]
+}
