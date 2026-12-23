@@ -859,7 +859,7 @@ section,.page-hero,.legal-hero,.hero{scroll-margin-top:104px}
 .wnav-card.is-current{background:var(--sage-soft);border-color:var(--sage);border-style:dashed}
 .wnav-here{margin-top:6px;align-self:flex-start;font-size:.82rem;font-weight:700;background:var(--sage-d);color:#fff;border-radius:999px;padding:2px 10px}
 .world-back{margin-top:4px}
-.world-card .world-more{display:inline-block;margin-top:14px;font-weight:700;color:var(--terra-d)}
+.world-card .world-more{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-weight:700;color:var(--terra-d)}
 @media (max-width:900px){
   .world-hero-grid{grid-template-columns:1fr;gap:30px}
   .host-portrait{max-width:440px;margin-inline:auto;transform:none}
