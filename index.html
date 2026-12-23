@@ -45,7 +45,7 @@
     <div class="hero-intro">
       <p class="status-pill">In development · Early-access interest list</p>
       <h1>Every child blooms <span class="accent">in their own time.</span></h1>
-      <p class="tagline">Little adventures. Big discoveries.</p>
+      <p class="tagline">A little world. A big imagination. <span>Every child blooms in their own time.</span></p>
     </div>
     <div class="hero-copy">
       <p class="lead">Explore handmade clay worlds, solve playful puzzles, and discover math alongside Sunpip, your child’s little learning companion.</p>
@@ -241,7 +241,7 @@
           <ul class="safety-chips" aria-label="Safety and privacy commitments">
             <li>100% offline gameplay</li><li>Zero ads</li><li>No third-party tracking</li><li>Progress stays on the device</li><li>No mic or camera in v1</li><li>No live AI chatbot in kids’ play</li><li>Content reviewed before release</li>
           </ul>
-          <p>AIROCKS LLC uses AI-assisted tools to help build Bloompip. Downloading, updating, or managing future purchases may require internet access. Details are in our <a href="/privacy/">Privacy Policy</a>.</p>
+          <p>AIROCKS LLC uses AI-assisted tools to help build Bloompip. Downloading, updating, or managing future purchases may require internet access. Details are in our <a href="/grown-ups/">Grown-Ups</a> · <a href="/press/">Press</a> · <a href="/privacy/">Privacy Policy</a>.</p>
         </div>
       </div>
       <p class="company-contact">Parents, educators, and reviewers: <a href="mailto:satish@bloompip.com">satish@bloompip.com</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></p>
@@ -282,8 +282,25 @@
   <p><em>Illustrative preview — in development</em></p>
   <button type="button" id="b95-calm-toggle" aria-pressed="false" onclick="var p=this.getAttribute('aria-pressed')==='true';this.setAttribute('aria-pressed',String(!p));document.getElementById('b95-calm-status').textContent=p?'Standard Play':'Calm Mode — Take your time.';">Toggle Standard Play / Calm Mode</button>
   <p id="b95-calm-status">Standard Play</p>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;" aria-label="Calm AAC buttons">
-    <button type="button">Stop</button><button type="button">Break</button><button type="button">Calm</button><button type="button">Help</button>
+  <div class="b95-aac-row" aria-label="Calm AAC buttons">
+    <button type="button" class="b95-aac-btn" onclick="document.getElementById('b95-aac-feedback').textContent='Selected: Stop';">Stop</button>
+    <button type="button" class="b95-aac-btn" onclick="document.getElementById('b95-aac-feedback').textContent='Selected: Break';">Break</button>
+    <button type="button" class="b95-aac-btn" onclick="document.getElementById('b95-aac-feedback').textContent='Selected: Calm';">Calm</button>
+    <button type="button" class="b95-aac-btn" onclick="document.getElementById('b95-aac-feedback').textContent='Selected: Help';">Help</button>
+  </div>
+  <p id="b95-aac-feedback" class="b95-pill" aria-live="polite">Tap any calm clay button</p>
+</section>
+
+<section id="b95-trust" class="b95-section">
+  <div class="b95-wrap">
+    <div class="b95-card">
+      <h2>Grown-Ups Trust &amp; Safety</h2>
+      <p>100% offline-first play with zero ads, zero timers, zero child login walls, and zero microphone or camera in v1. <a href="/grown-ups/">Read our full Grown-Ups &amp; Educator Guide →</a></p>
+    </div>
+    <div class="b95-card">
+      <h2>Free Starter + Family Pass (Planned)</h2>
+      <p>Planned 7-day trial across iPhone, iPad, Android, and Amazon Fire tablets with planned cross-platform purchase restoration. <strong>Final pricing and supported devices will be announced before launch.</strong></p>
+    </div>
   </div>
 </section>
 <section id="b95-faq" class="b95-wrap" style="padding:24px 20px;">

@@ -420,7 +420,7 @@ section,.page-hero,.legal-hero,.hero{scroll-margin-top:104px}
   .world-info>div{grid-column:2;grid-row:4;justify-self:start;align-self:start;margin-top:14px}
 }
 
-/* Meet Pip portrait (worlds page): matte inset so both hands have clear breathing room inside the white frame */
+/* Sunpip portrait (worlds page): matte inset so both hands have clear breathing room inside the white frame */
 .pip-portrait{padding:12px 14px 14px;background:#fff}
 .pip-portrait img{border-radius:16px}
 
@@ -948,3 +948,9 @@ section,.page-hero,.legal-hero,.hero{scroll-margin-top:104px}
 .b95-main { padding: 40px 20px 64px; }
 .b95-card { background: #FFFDF8; border: 2px solid #E5D8C3; border-radius: 16px; padding: 20px; margin: 18px 0; }
 @media (prefers-reduced-motion: reduce) { .b95-card, .b95-body * { transition: none !important; animation: none !important; } }
+
+.b95-aac-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+.b95-aac-btn { background: #FFFDF8; border: 2px solid #D9CBB8; border-radius: 999px; padding: 10px 18px; font-family: 'Fredoka', sans-serif; font-weight: 600; color: #3B3340; cursor: pointer; }
+.b95-pill { display: inline-block; background: #F0F6F2; border-radius: 999px; padding: 6px 14px; font-size: 0.9rem; }
+#b95-faq details { background: #FFFDF8; border: 2px solid #E5D8C3; border-radius: 14px; padding: 12px 16px; margin-bottom: 10px; }
+#b95-faq summary { font-family: 'Fredoka', sans-serif; font-weight: 600; cursor: pointer; }
