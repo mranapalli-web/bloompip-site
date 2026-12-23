@@ -936,3 +936,15 @@ section,.page-hero,.legal-hero,.hero{scroll-margin-top:104px}
   .world-hero .world-intro{margin-top:12px;padding-top:10px}
   .world-jump{margin-top:6px;font-size:.95rem}
 }
+
+/* Beat-95 Phase A styles */
+.b95-body { background: #FAF5EC; color: #3B3340; font-family: 'Andika', sans-serif; margin: 0; line-height: 1.6; }
+.b95-wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.b95-header { border-bottom: 1px solid #E5D8C3; padding: 14px 0; }
+.b95-header .b95-wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.b95-brand { font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 1.35rem; color: #3B3340; text-decoration: none; }
+.b95-header nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.b95-header nav a { color: #3B3340; text-decoration: none; font-weight: 600; }
+.b95-main { padding: 40px 20px 64px; }
+.b95-card { background: #FFFDF8; border: 2px solid #E5D8C3; border-radius: 16px; padding: 20px; margin: 18px 0; }
+@media (prefers-reduced-motion: reduce) { .b95-card, .b95-body * { transition: none !important; animation: none !important; } }

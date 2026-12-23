@@ -1,0 +1,22 @@
+{
+  "schema": "bloompip-site.asset-manifest.v1",
+  "zeroRepeatPolicy": true,
+  "awaitingUniqueReplacement": [
+    {
+      "slot": "BP-008",
+      "note": "Impossible Bakery near-duplicate of Tidal Theater"
+    },
+    {
+      "slot": "BP-009",
+      "note": "Missing Fennel card"
+    },
+    {
+      "slot": "BP-002..007",
+      "note": "/worlds/ cards"
+    },
+    {
+      "slot": "BP-010",
+      "note": "Empty Sunpip egg shell"
+    }
+  ]
+}
